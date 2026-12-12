@@ -118,11 +118,11 @@ This is just a sample of environment variables we have included.
 
 ## Environment Setup
 
-To run the project, you need to install Node. This project uses Node version 20. Consider installing [NVM](https://github.com/nvm-sh/nvm) for virtual environment management.
+To run the project, you need to install Node. This project uses Node version 24. Consider installing [NVM](https://github.com/nvm-sh/nvm) for virtual environment management.
 
 ```
-nvm install 20.4.0
-nvm use 20.4.0
+nvm install 24
+nvm use 24
 ```
 
 ## Starting the App
