@@ -12,7 +12,7 @@
     "test:debug": "cross-env DEBUG=jest NODE_OPTIONS=--experimental-vm-modules jest --config jest.config.cjs ./app/__tests__"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=24"
   },
   "repository": "https://github.com/team-telnyx/ai-chatbot",
   "author": "ciaranp@telnyx.com",

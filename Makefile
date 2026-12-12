@@ -3,7 +3,7 @@ service := ai-chatbot
 port := 3000
 
 main_image := $(service):$(tag)
-node_version := 19.8.1
+node_version := 24
 
 docker_build_args = \
 	--build-arg GIT_COMMIT=$(shell git show -s --format=%H) \
