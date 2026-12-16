@@ -19,9 +19,9 @@
   "license": "MIT",
   "private": false,
   "dependencies": {
-    "axios": "^1.7.4",
+    "axios": "^1.20.0",
     "cors": "^2.8.5",
-    "csvtojson": "^2.0.10",
+    "csvtojson": "^2.0.13",
     "dotenv": "^16.0.3",
     "express": "^4.20.0",
     "express-hcaptcha": "^0.0.3",
@@ -43,10 +43,10 @@
     "string-similarity": "^4.0.4",
     "unist-builder": "^3.0.1",
     "unist-util-filter": "^4.0.1",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.12",
+    "@babel/core": "^7.29.6",
     "@jest/globals": "^29.7.0",
     "@types/cors": "^2.8.13",
     "@types/express": "^4.17.15",
